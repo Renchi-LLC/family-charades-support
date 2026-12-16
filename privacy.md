@@ -23,7 +23,7 @@ Tilting only marks a word as guessed or skipped. It is never stored or sent.
 
 ## Network
 
-The app goes online only if you enter a link to a sheet. It then downloads your words from there over an encrypted connection (HTTPS) and uploads nothing. As with any web page, that site (such as Google) sees your IP address.
+The app never goes online. It uploads and downloads nothing.
 
 ## Children
 
@@ -55,7 +55,7 @@ Any change to this policy will appear on this page with a new date. Questions: *
 
 ## 网络
 
-只有你自己填了表格链接，App 才会联网，通过加密连接 (HTTPS) 从那里下载你的词，不会上传任何内容。和打开任何网页一样，对方网站（比如 Google）会看到你的 IP 地址。
+App 不联网，不会上传或下载任何东西。
 
 ## 孩子
 

@@ -5,9 +5,9 @@ permalink: /privacy
 
 # Family Charades 你比我猜 Privacy Policy
 
-**Effective date: December 16, 2026**
+**Effective date: December 2026**
 
-Family Charades does not collect or share any personal information. No accounts, no ads, no analytics.
+Family Charades does not collect or share any personal information. No accounts of our own, no ads, no analytics.
 
 ## What stays on your device
 
@@ -21,13 +21,17 @@ Deleting the app deletes it. We run no servers and hold no data of yours to dele
 
 Tilting only marks a word as guessed or skipped. It is never stored or sent.
 
-## Network
+## Achievements
 
-The app never goes online. It uploads and downloads nothing.
+If your phone is signed in to Game Center (iPhone) or Play Games (Android), the app reports the achievements you unlock to Apple or Google for your own game profile. Apple and Google handle that under their own privacy policies. Apart from that, the app uploads nothing. Everything works without signing in.
+
+## Tips
+
+Where the app offers a tip for the developer, the app store handles the payment under its own privacy policy. We never see your payment details.
 
 ## Children
 
-This game is for the whole family. Nothing is collected when children use it either.
+This game is for the whole family. We collect nothing when children use it either.
 
 ## Changes and contact
 
@@ -37,9 +41,9 @@ Any change to this policy will appear on this page with a new date. Questions: *
 
 # 隐私政策
 
-**生效日期：2026 年 12 月 16 日**
+**生效日期：2026 年 12 月**
 
-「你比我猜」(Family Charades) 不收集、也不分享你的任何个人信息。没有账号，没有广告，没有统计。
+「你比我猜」(Family Charades) 不收集、也不分享你的任何个人信息。我们没有自己的账号系统，没有广告，没有统计。
 
 ## 存在你设备上的内容
 
@@ -53,13 +57,17 @@ Any change to this policy will appear on this page with a new date. Questions: *
 
 只用来判断猜对还是跳过，不会保存，也不会发送。
 
-## 网络
+## 成就
 
-App 不联网，不会上传或下载任何东西。
+如果你的手机登录了 Game Center（iPhone）或 Play 游戏（安卓），App 会把你解锁的成就报给苹果或 Google，记在你自己的游戏资料里，由他们按各自的隐私政策处理。除此之外，App 不上传任何东西。不登录也能照常玩。
+
+## 打赏
+
+App 里如果有打赏，付款由应用商店按它自己的隐私政策处理，我们拿不到你的付款信息。
 
 ## 孩子
 
-这个游戏适合全家一起玩。孩子使用时，同样不收集任何信息。
+这个游戏适合全家一起玩。孩子使用时，我们同样不收集任何信息。
 
 ## 改动和联系方式
 

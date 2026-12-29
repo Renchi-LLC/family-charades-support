@@ -7,7 +7,7 @@ permalink: /privacy
 
 **Effective date: December 2026**
 
-Family Charades does not collect or share any personal information. No accounts of our own, no ads, no analytics.
+We, the developer of Family Charades, do not collect or receive any personal information. No accounts of our own, no ads, no analytics of our own.
 
 ## What stays on your device
 
@@ -23,7 +23,7 @@ Tilting only marks a word as guessed or skipped. It is never stored or sent.
 
 ## Achievements
 
-If your phone is signed in to Game Center (iPhone) or Play Games (Android), the app reports the achievements you unlock to Apple or Google for your own game profile. Apple and Google handle that under their own privacy policies. Apart from that, the app uploads nothing. Everything works without signing in.
+If your phone is signed in to Game Center (iPhone) or Play Games (Android), the app reports the achievements you unlock to Apple or Google for your own game profile. On Android, Google's Play Games software in the app also sends Google your Play Games identity (player ID, name and picture) and diagnostic data about itself. Apple and Google handle all of this under their own privacy policies, and none of it reaches us. On Android you can delete it in your Play Games profile. Apart from that, the app uploads nothing. Everything works without signing in.
 
 ## Tips
 
@@ -43,7 +43,7 @@ Any change to this policy will appear on this page with a new date. Questions: *
 
 **生效日期：2026 年 12 月**
 
-「你比我猜」(Family Charades) 不收集、也不分享你的任何个人信息。我们没有自己的账号系统，没有广告，没有统计。
+「你比我猜」(Family Charades) 的开发者不收集、也收不到你的任何个人信息。我们没有自己的账号系统，没有广告，也没有自己的统计。
 
 ## 存在你设备上的内容
 
@@ -59,7 +59,7 @@ Any change to this policy will appear on this page with a new date. Questions: *
 
 ## 成就
 
-如果你的手机登录了 Game Center（iPhone）或 Play 游戏（安卓），App 会把你解锁的成就报给苹果或 Google，记在你自己的游戏资料里，由他们按各自的隐私政策处理。除此之外，App 不上传任何东西。不登录也能照常玩。
+如果你的手机登录了 Game Center（iPhone）或 Play 游戏（安卓），App 会把你解锁的成就报给苹果或 Google，记在你自己的游戏资料里。在安卓上，App 里 Google 的 Play 游戏组件还会把你的 Play 游戏身份（玩家 ID、昵称和头像）和它自身的诊断数据发给 Google。这些都由苹果或 Google 按各自的隐私政策处理，我们拿不到。安卓上可以在 Play 游戏的个人资料里删除这些数据。除此之外，App 不上传任何东西。不登录也能照常玩。
 
 ## 打赏
 
